@@ -170,7 +170,7 @@
       for (let i = 0; i < blocks.length; i++) {
         const block = blocks[i];
         if (block.carried) {
-          block.x = player.x + (player.facing > 0 ? player.w + 5 : -block.size - 5);
+          block.x = player.x + (player.facing > 0 ? player.w + 6 : -block.size - 6);
           block.y = player.y + 4;
           continue;
         }
