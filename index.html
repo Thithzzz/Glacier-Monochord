@@ -195,7 +195,7 @@
           const dx = other.x - block.x, dy = other.y - block.y;
           const distance = Math.hypot(dx, dy);
           if (distance > 0 && distance < 120) {
-            const force = (block.polarity === other.polarity ? -1 : 1) * (120 - distance) * 0.0007;
+            const force = (block.polarity === other.polarity ? -1 : 1) * (120 - distance) * 0.00075;
             block.vx -= dx / distance * force; block.vy -= dy / distance * force;
             other.vx += dx / distance * force; other.vy += dy / distance * force;
           }

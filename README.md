@@ -36,3 +36,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 13 - Make the tuned string walkable and the untuned string repel the player.
 - Phase 14 - Add rune blocks with gravity, platform collisions, and polarity colors.
 - Phase 15 - Allow nearby rune blocks to be picked up and carried.
+- Phase 16 - Apply polarity-dependent forces between nearby rune blocks.
