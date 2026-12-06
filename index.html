@@ -272,6 +272,7 @@
           player.vx = 0;
         }
       }
+      player.x = Math.max(0, Math.min(W - player.w, player.x));
       const leverNearby = Math.abs(player.x + player.w / 2 - 300) < 70 && player.y + player.h >= 420;
       const touchingBridge = Math.abs(player.x + player.w / 2 - bridge.x) < bridge.width / 2 + 24 && Math.abs(player.y + player.h - monochord.y) < 58;
       if (!bridge.isLocked && (leverNearby || touchingBridge)) {
