@@ -338,7 +338,7 @@
     function drawPlatforms() {
       for (const p of platforms) {
         ctx.fillStyle = "#cce3de"; ctx.fillRect(p.x, p.y, p.w, p.h);
-        ctx.fillStyle = "#8eb7bc"; ctx.fillRect(p.x, p.y, p.w, 9);
+        ctx.fillStyle = "#93bbc0"; ctx.fillRect(p.x, p.y, p.w, 9);
         ctx.strokeStyle = "#718d9e"; ctx.lineWidth = 2; ctx.strokeRect(p.x + 1, p.y + 1, p.w - 2, p.h - 2);
         ctx.strokeStyle = "rgba(255,255,255,.55)"; ctx.lineWidth = 1;
         for (let x = p.x + 24; x < p.x + p.w - 10; x += 58) {
