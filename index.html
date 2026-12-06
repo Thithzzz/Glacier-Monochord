@@ -83,7 +83,7 @@
         clink: [880, 1320, .13, "triangle"],
         crack: [72, 38, .55, "sawtooth"],
         buzz: [115, 64, .32, "square"],
-        chord: [523.25, 784, .8, "sine"]
+        chord: [528, 784, .8, "sine"]
       };
       const [start, end, duration, type] = presets[kind];
       oscillator.type = type; oscillator.frequency.setValueAtTime(start, now);

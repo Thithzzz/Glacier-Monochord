@@ -46,3 +46,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 23 - Shatter the unlocked setup or slice the cornice in harmony.
 - Phase 24 - Complete a site when the player reaches the far-cliff beacon.
 - Phase 25 - Start two string oscillators on the first keypress.
+- Phase 26 - Synthesize block, crack, bounce, and harmonic-lock sound effects.
