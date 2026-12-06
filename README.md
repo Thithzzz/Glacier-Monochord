@@ -28,3 +28,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 05 - Support jump release to cut upward velocity for a shorter jump.
 - Phase 06 - Render layered mountain silhouettes and 80 drifting snow particles.
 - Phase 07 - Span the crevasse with a pinned monochord string.
+- Phase 08 - Animate the string with phase-driven harmonic sine waves.

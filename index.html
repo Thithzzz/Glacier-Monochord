@@ -366,7 +366,7 @@
       const drawSegment = (from, to, length, side) => {
         const ratioError = Math.min(1, Math.abs((gameState.ratio || monochord.targetRatio) - monochord.targetRatio) * 1.8);
         const amp = bridge.isLocked ? 2 : 7 + ratioError * 9;
-        const cycles = Math.max(2, Math.round(length / 24));
+        const cycles = Math.max(2, Math.round(length / 22));
         ctx.beginPath();
         for (let x = from; x <= to; x += 3) {
           const t = (x - from) / Math.max(1, to - from);
