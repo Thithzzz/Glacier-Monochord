@@ -316,7 +316,7 @@
       }
       if (player.y > H + 80) Object.assign(player, { x: 90, y: 418, vx: 0, vy: 0, isGrounded: true });
       for (const flake of snow) {
-        flake.x += (flake.drift - 26) * dt;
+        flake.x += (flake.drift - 25) * dt;
         flake.y += flake.speed * dt;
         if (flake.y > H + 5) { flake.y = -5; flake.x = Math.random() * W; }
         if (flake.x < -5) flake.x = W + 5;
