@@ -287,7 +287,7 @@
         if (bridge.isLocked) {
           player.y = monochord.y - player.h; player.vy = 0; player.isGrounded = true;
         } else {
-          player.vy = -16; player.vx = -player.facing * 6; player.isGrounded = false; gameState.shake = 13; playEffect("buzz");
+          player.vy = -16; player.vx = -player.facing * 6.2; player.isGrounded = false; gameState.shake = 13; playEffect("buzz");
         }
       }
       gameState.ratio = ratio;

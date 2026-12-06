@@ -33,3 +33,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 10 - Let the player adjust the bridge from the lever or track.
 - Phase 11 - Track left and right string lengths against the target ratio.
 - Phase 12 - Render independent waves on each side of the bridge node.
+- Phase 13 - Make the tuned string walkable and the untuned string repel the player.
