@@ -34,3 +34,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 11 - Track left and right string lengths against the target ratio.
 - Phase 12 - Render independent waves on each side of the bridge node.
 - Phase 13 - Make the tuned string walkable and the untuned string repel the player.
+- Phase 14 - Add rune blocks with gravity, platform collisions, and polarity colors.

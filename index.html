@@ -175,7 +175,7 @@
           continue;
         }
         if (block.slot) continue;
-        block.vy = Math.min(12, block.vy + 0.34);
+        block.vy = Math.min(12, block.vy + 0.36);
         block.x += block.vx; block.y += block.vy;
         block.vx *= 0.91;
         for (const platform of platforms) {
