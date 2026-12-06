@@ -23,3 +23,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 
 - Phase 01 — Project setup, canvas, and fixed-timestep game loop.
 - Phase 02 - Define and render crisp glacier cliff platforms with icy highlights.
+- Phase 03 - Add accelerated horizontal movement and gravity-driven player physics.

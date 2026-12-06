@@ -259,7 +259,7 @@
       gameState.time += dt;
       monochord.phase += dt * (bridge.isLocked ? 13 : 7);
       const direction = (keys.has("arrowright") || keys.has("d") ? 1 : 0) - (keys.has("arrowleft") || keys.has("a") ? 1 : 0);
-      if (direction) { player.vx += direction * 0.75; player.facing = direction; }
+      if (direction) { player.vx += direction * 0.78; player.facing = direction; }
       else player.vx *= 0.82;
       player.vx = Math.max(-6.4, Math.min(6.4, player.vx));
       player.vy = Math.min(14, player.vy + 0.48);
