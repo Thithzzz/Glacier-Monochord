@@ -1,0 +1,24 @@
+# G1591: Glacier Monochord
+
+A self-contained HTML5 canvas platform-puzzle game. Open `index.html` in a modern browser; there is no build step or external dependency. The browser enables synthesized audio on the first keypress.
+
+## Controls
+
+- **A / D** or **Left / Right** — move
+- **Space**, **W**, or **Up** — jump; release early for a shorter jump
+- **E** or **Shift** — pick up / drop a polarity rune
+- **Q / E** — slide the bridge while near the cliff lever or bridge
+- **P** or **Escape** — pause / resume
+- **R** — restart the current harmonic site
+
+## Campaign
+
+Five sites introduce the octave (1:2), perfect fifth (2:3), perfect fourth (3:4) with separated runes, a faster cornice shear, and a compound 1:2:1 string. Pair opposite-polarity runes in the bridge slots and tune the bridge before the cornice falls; the harmonic string safely slices it. Reach the beacon to continue.
+
+## Implementation
+
+The rendering, styles, input, physics, Web Audio synthesis, and campaign data are all in `index.html`. The game uses a fixed 60 Hz simulation step and an AABB collision resolver, with canvas dimensions of 960 × 600 scaled to the viewport.
+
+## Phase commits
+
+- Phase 01 — Project setup, canvas, and fixed-timestep game loop.
