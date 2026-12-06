@@ -143,7 +143,7 @@
         const leftSlotX = bridge.x - 28, rightSlotX = bridge.x + 28;
         const centerX = carriedBlock.x + carriedBlock.size / 2;
         const leftDistance = Math.abs(centerX - leftSlotX), rightDistance = Math.abs(centerX - rightSlotX);
-        if (Math.min(leftDistance, rightDistance) < 38 && Math.abs(carriedBlock.y + carriedBlock.size - bridge.railY) < 54) {
+        if (Math.min(leftDistance, rightDistance) < 40 && Math.abs(carriedBlock.y + carriedBlock.size - bridge.railY) < 54) {
           const side = leftDistance <= rightDistance ? "left" : "right";
           const previous = slots[side];
           if (previous) { previous.slot = null; previous.y = bridge.railY - previous.size; }
