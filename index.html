@@ -364,7 +364,7 @@
         ctx.fillStyle = "#61778c"; ctx.beginPath(); ctx.arc(x, monochord.y, 2, 0, Math.PI * 2); ctx.fill();
       }
       const drawSegment = (from, to, length, side) => {
-        const ratioError = Math.min(1, Math.abs((gameState.ratio || monochord.targetRatio) - monochord.targetRatio) * 1.8);
+        const ratioError = Math.min(1, Math.abs((gameState.ratio || monochord.targetRatio) - monochord.targetRatio) * 1.9);
         const amp = bridge.isLocked ? 2 : 7 + ratioError * 9;
         const cycles = Math.max(2, Math.round(length / 22));
         ctx.beginPath();

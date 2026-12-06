@@ -32,3 +32,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 09 - Draw the metal bridge track beneath the monochord.
 - Phase 10 - Let the player adjust the bridge from the lever or track.
 - Phase 11 - Track left and right string lengths against the target ratio.
+- Phase 12 - Render independent waves on each side of the bridge node.
