@@ -40,3 +40,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 17 - Snap dropped blocks into the bridge slots when they are close.
 - Phase 18 - Require opposite rune polarities and a balanced bridge to lock.
 - Phase 19 - Turn the tuned bridge golden and show its harmonic aura.
+- Phase 20 - Place a jagged cornice above the crevasse with a stress meter.
