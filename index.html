@@ -295,7 +295,7 @@
       updateCornice(dt);
       if (leftOscillator && rightOscillator) {
         const now = audioContext.currentTime;
-        leftOscillator.frequency.setTargetAtTime(Math.max(80, 32000 / Math.max(50, leftLength)), now, .08);
+        leftOscillator.frequency.setTargetAtTime(Math.max(80, 31500 / Math.max(50, leftLength)), now, .08);
         rightOscillator.frequency.setTargetAtTime(Math.max(80, 32000 / Math.max(50, monochord.endX - bridge.x)), now, .08);
       }
       if (gameState.banner > 0) gameState.banner -= dt;
