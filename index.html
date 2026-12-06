@@ -360,7 +360,7 @@
       ctx.strokeStyle = "#91a9b5"; ctx.lineWidth = 2; ctx.beginPath();
       ctx.moveTo(monochord.startX, monochord.y); ctx.lineTo(monochord.endX, monochord.y); ctx.stroke();
       for (const x of [monochord.startX, monochord.endX]) {
-        ctx.fillStyle = "#e0f5f1"; ctx.beginPath(); ctx.arc(x, monochord.y, 6, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = "#e0f5f1"; ctx.beginPath(); ctx.arc(x, monochord.y, 7, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = "#61778c"; ctx.beginPath(); ctx.arc(x, monochord.y, 2, 0, Math.PI * 2); ctx.fill();
       }
       const drawSegment = (from, to, length, side) => {
