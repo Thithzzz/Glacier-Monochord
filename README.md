@@ -30,3 +30,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 07 - Span the crevasse with a pinned monochord string.
 - Phase 08 - Animate the string with phase-driven harmonic sine waves.
 - Phase 09 - Draw the metal bridge track beneath the monochord.
+- Phase 10 - Let the player adjust the bridge from the lever or track.

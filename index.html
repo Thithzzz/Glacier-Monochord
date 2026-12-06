@@ -277,7 +277,7 @@
       const touchingBridge = Math.abs(player.x + player.w / 2 - bridge.x) < bridge.width / 2 + 24 && Math.abs(player.y + player.h - monochord.y) < 58;
       if (!bridge.isLocked && (leverNearby || touchingBridge)) {
         const slide = (keys.has("e") || keys.has("arrowright") ? 1 : 0) - (keys.has("q") || keys.has("arrowleft") ? 1 : 0);
-        bridge.x = Math.max(monochord.startX + 52, Math.min(monochord.endX - 52, bridge.x + slide * 2.4));
+        bridge.x = Math.max(monochord.startX + 52, Math.min(monochord.endX - 52, bridge.x + slide * 2.6));
       }
       const leftLength = bridge.x - monochord.startX;
       const ratio = leftLength / (monochord.endX - bridge.x);
