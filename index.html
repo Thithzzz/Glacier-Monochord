@@ -381,7 +381,7 @@
       const points = [monochord.startX, ...nodes, monochord.endX];
       for (let i = 0; i < points.length - 1; i++) drawSegment(points[i], points[i + 1], points[i + 1] - points[i], i % 2 ? -1 : 1);
       if (bridge.isLocked) {
-        ctx.strokeStyle = "rgba(255,209,102,.2)"; ctx.lineWidth = 12; ctx.beginPath();
+        ctx.strokeStyle = "rgba(255,209,102,.2)"; ctx.lineWidth = 14; ctx.beginPath();
         ctx.moveTo(monochord.startX, monochord.y); ctx.lineTo(monochord.endX, monochord.y); ctx.stroke();
         ctx.strokeStyle = "#ffd166"; ctx.lineWidth = 3; ctx.beginPath();
         ctx.moveTo(monochord.startX, monochord.y); ctx.lineTo(monochord.endX, monochord.y); ctx.stroke();
