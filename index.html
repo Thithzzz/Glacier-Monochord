@@ -234,7 +234,7 @@
         if (cornice.y + cornice.h >= monochord.y) {
           cornice.y = monochord.y - cornice.h;
           if (bridge.isLocked) {
-            for (let i = 0; i < 18; i++) snowBurst.push({ x: cornice.x + Math.random() * cornice.w, y: cornice.y + cornice.h, vx: (Math.random() - .5) * 85, vy: -20 - Math.random() * 65, life: 1 });
+            for (let i = 0; i < 20; i++) snowBurst.push({ x: cornice.x + Math.random() * cornice.w, y: cornice.y + cornice.h, vx: (Math.random() - .5) * 85, vy: -20 - Math.random() * 65, life: 1 });
           } else {
             if (slots.left) { slots.left.slot = null; slots.left.vy = -5; }
             if (slots.right) { slots.right.slot = null; slots.right.vy = -5; }
