@@ -49,3 +49,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 26 - Synthesize block, crack, bounce, and harmonic-lock sound effects.
 - Phase 27 - Show the target interval and live bridge position at the top of the canvas.
 - Phase 28 - Display rune pairing and a circular cornice shear gauge.
+- Phase 29 - Configure octave, fifth, fourth, fast-shear, and compound stages.
