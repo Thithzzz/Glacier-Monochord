@@ -472,8 +472,8 @@
       ctx.beginPath(); ctx.moveTo(394 + needle * 172, 57); ctx.lineTo(394 + needle * 172, 69); ctx.stroke();
       ctx.textAlign = "left"; ctx.font = "10px system-ui"; ctx.fillStyle = "#a9c5d0";
       ctx.fillText(bridge.isLocked ? "HARMONIC" : Math.abs(gameState.ratio - level.targetRatio) < .02 ? "IN TUNE" : "DISSONANT", 24, 84);
-      ctx.strokeStyle = "#9bb6c3"; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(44, 58, 18, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * cornice.stress / 100); ctx.stroke();
-      ctx.strokeStyle = "rgba(255,255,255,.15)"; ctx.beginPath(); ctx.arc(44, 58, 18, 0, Math.PI * 2); ctx.stroke();
+      ctx.strokeStyle = "#9bb6c3"; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(44, 58, 19, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * cornice.stress / 100); ctx.stroke();
+      ctx.strokeStyle = "rgba(255,255,255,.15)"; ctx.beginPath(); ctx.arc(44, 58, 19, 0, Math.PI * 2); ctx.stroke();
       ctx.fillStyle = "#d5e6ed"; ctx.font = "10px system-ui"; ctx.fillText("SHEAR", 69, 62);
       ctx.fillStyle = "#00f0ff"; ctx.fillText("[N]", 790, 36);
       ctx.fillStyle = "#a9c5d0"; ctx.fillText("+", 817, 36);
