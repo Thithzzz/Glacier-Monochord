@@ -25,3 +25,4 @@ The rendering, styles, input, physics, Web Audio synthesis, and campaign data ar
 - Phase 02 - Define and render crisp glacier cliff platforms with icy highlights.
 - Phase 03 - Add accelerated horizontal movement and gravity-driven player physics.
 - Phase 04 - Clamp the player to the canvas after platform-side collision resolution.
+- Phase 05 - Support jump release to cut upward velocity for a shorter jump.
