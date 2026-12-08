@@ -17,7 +17,7 @@ Five sites introduce the octave (1:2), perfect fifth (2:3), perfect fourth (3:4)
 
 ## Implementation
 
-The rendering, styles, input, physics, Web Audio synthesis, and campaign data are all in `index.html`. The game uses a fixed 60 Hz simulation step and an AABB collision resolver, with canvas dimensions of 960 × 600 scaled to the viewport.
+The page markup is in `index.html`, styles are in `style.css`, and rendering, input, physics, Web Audio synthesis, and campaign data are in `script.js`. The game uses a fixed 60 Hz simulation step and an AABB collision resolver, with canvas dimensions of 960 × 600 scaled to the viewport.
 
 ## Phase commits
 
